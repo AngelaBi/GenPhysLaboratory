@@ -414,7 +414,7 @@ Sketch of the Venturi tube setup for the second experiment (Bernoulli).
 #### ○ Part I: Determining Flow Rate $R$
 
 24. - [ ] Create a data table:
-    - 6 rows for five trials of the measuring flow rate as well as the average flow rate $R_\text{avg}$ and standard deviation of your flow rate $\sigma_R$.
+    - 7 rows for five trials of the measuring flow rate as well as the average flow rate $R_\text{avg}$ and standard deviation of your flow rate $\sigma_R$.
     - Columns for the volume $\Delta V$ of water, elapsed time $\Delta t$ it took to flow, and flow rate $R$.
 
 25. - [ ] With water in the pitcher, open the release valve (spout) to allow water to flow and remove all air bubbles within the tubing to achieve laminar flow. After a few seconds, close the bottom releave valve (after the venturi tube) at the end of the tube to halt the flow. Take whatever water is in the catch basin and return it to the pitcher.
@@ -508,7 +508,7 @@ Sketch of the Venturi tube setup for the second experiment (Bernoulli).
 
 44. - [ ] Record both $P_{1\text{,actual}}$ and $P_{2\text{,actual}}$. There should be a difference of ~2--5 kPa, if not, double check that the pressure tubing was properly reconnected and water is flowing was flowing. As needed, check with an instructor.
 
-45. - [ ] Rerun this process from Step 21 an additional 4 times for a total of 5 trials.
+45. - [ ] Refill to the fill line, and rerun this process from Step 40 an additional 4 times for a total of 5 trials.
 
 46. - [ ] Determine the averages $P_{1\text{,actual,avg}}$ and $P_{2\text{,actual,avg}}$ values from your five trials. Also determine their standard deviations $\sigma_{P_{1\text{,actual,avg}}}$ and $\sigma_{P_{2\text{,actual,avg}}}$.
 

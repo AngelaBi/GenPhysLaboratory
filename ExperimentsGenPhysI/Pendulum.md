@@ -183,6 +183,7 @@ When the pendulum swings with very small angles, the period is essentially indep
 
 1. [ ] **Five Cases:** For this experiment, you will use approximate pendulum lengths as listed in {numref}`tab-five-pendulum-length-cases`. You don't have to set the lengths to be exactly those lengths. The point here is to cover a wide range to investigate how the motion is dependent on pendulum length. Get close and make sure to measure the thread length carefully; record the measured value, and determine the total pendulum length for the given case. For each case, perform the following steps listed in {ref}`detailsteps-ConsEnTrack` and record the data appropriately in your spreadsheet.
 
+<!---
     ```{table} Five experimental pendulum-length cases
     :name: tab-five-pendulum-length-cases
     | Case | Rough Pendulum Length | Angle Size |
@@ -194,9 +195,34 @@ When the pendulum swings with very small angles, the period is essentially indep
     |  5   |    170 cm        |   LARGE    |
     ```
 
-2. [ ] **NOTE ON NUMBER OF TRIALS:** For each of the five cases, each person will perform 5 time trials. Everyone can record at roughly the same time, but don't worry if you aren't all timing the exact same swings (i.e. someone starts a half or whole cycle late); just make sure to time a total of 10 cycles for each trial. By everyone taking data for 5 time trials each, and doing so simultaneously, a two-person group will end up with 10 total data points, and a three-person group will have 15 total data points for each case, etc. while saving time running the lab.
+```{figure} PendulumFigures/M9_Pendulum_34_v01-2026.png
+:name: M03_pendulum_Fig34
+:width: auto
+:align: center
+
+Force Diagram and variables used in the pendulum experiment.
+```
+
+--->
 
 
+  ```{list-table} Five experimental pendulum-length cases
+  :header-rows: 0
+  :name: tab-five-pendulum-length-cases
+
+  * - ```{figure} PendulumFigures/M9_Pendulum_30_v01-2026.png
+      :name: M03_pendulum_Fig30
+      :width: auto
+      :align: center
+      ```
+  ```
+
+
+
+2. - [ ] **NOTE ON NUMBER OF TRIALS:** For each of the five cases, each person will perform 5 time trials. Everyone can record at roughly the same time, but don't worry if you aren't all timing the exact same swings (i.e. someone starts a half or whole cycle late); just make sure to time a total of 10 cycles for each trial. By everyone taking data for 5 time trials each, and doing so simultaneously, a two-person group will end up with 10 total data points, and a three-person group will have 15 total data points for each case, etc. while saving time running the lab.
+
+
+<!---
 3. Create a data table for the given case (this table can be copied/pasted for the additional cases):
     - [ ] *Common data for the entire experiment* including the ball radius and the accepted $g = 9.803\,\text{m/s}^2$ for Fairfield.
     - [ ] *Common data for each individual case* including:
@@ -234,6 +260,33 @@ When the pendulum swings with very small angles, the period is essentially indep
       - [ ] Include an additional section for plotting and analysis
         - Columns for all $L$ and $T^2$ values from all small-amplitude trials across all relevant cases combined together for easy plotting
         - Section for `LINEST` function. Must be an empty 2 column $\times$ 5 row section in your spreadsheet as those cells will be autopopulated by the `LINEST` function later on. Used for determining the slope and the slope's uncertainty
+--->
+
+
+3. Create a data table for the given case (this table can be copied/pasted for the additional cases):
+    - [ ] *Common data for the entire experiment* including the ball radius and the accepted $g = 9.803\,\text{m/s}^2$ for Fairfield.
+    - [ ] *Common data for each individual case* including:
+      ```{figure} PendulumFigures/M9_Pendulum_31_v02-2026.png
+      :name: M03_pendulum_Fig31
+      :width: 100%
+      :class: full-height
+      :align: center
+      ```
+    - [ ] *Data table* including enough **rows** to include all time trials for your group and **columns** including, but not limited to:
+      ```{figure} PendulumFigures/M9_Pendulum_32_v02-2026.png
+      :name: M03_pendulum_Fig32
+      :width: 100%
+      :class: full-height
+      :align: center
+      ```
+    - [ ] Include an additional data row for summarizing your results including, but not limited to:
+      ```{figure} PendulumFigures/M9_Pendulum_33_v02-2026.png
+      :name: M03_pendulum_Fig33
+      :width: 100%
+      :class: full-height
+      :align: center
+      ```
+
 
 
 
@@ -339,17 +392,25 @@ g_{\text{small-amp,max}} = 4\pi^2 \frac{(L + \delta L)}{(T - \delta T)^2}
 16. **Graphical Analysis:**
 
     - [ ] Using ***all data points*** (not just the averages) from the four *small amplitude* cases (Cases 1--4), plot the square of the period, $T^2$, as a function of the pendulum length $L$ (i.e. dependent variable $T^2$ on y-axis, independent variable $L$ on x-axis). **Do not** use the large angle Case 5.
-      - As needed, make additional columns that include 
-      - Draw two best-fit lines through your data points. You can do so by right clicking on data by adding a trendline.
-        - !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! TO BE UPDATED !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-       (force the fit to pass through the origin by setting the y-intercept to 0).
-      - Display the equation for the fit line on your plot.
-    - [ ] Determine the slope of your graph using the `LINEST` function:
-      - `=LINEST(y-values,x-values,FALSE,TRUE)`
-      - where the y-values at your $T^2$ values
-      - x-values are your $L$ values
-      - False to set the y-intercept to zero
-      - True to return statistics on the fit
+      - As needed, make additional columns that include all necessary data points in a single, uninterrupted list of data points
+      - Draw two best-fit lines through your data points. You can do so by right clicking on data points on the plot and selecting "Add Trendline"; alternatively, you can double click on the chart, left click on the data points, and use the format sidebar to add and edit trendlines.
+        - [ ] For Trendline 1:
+          - Set trend type to Linear. ***Consider: why?***
+          - Display equation on chart
+        - [ ] For a similar Trendline 2:
+          - Set Intercept to 0 to force the fit through $y=0$. ***Begin considering, does this make sense?***
+          - Display equation on chart
+    - [ ] Determine the slopes of your graph using the `LINEST` function for both when the y-intercept is calculated normally, and when the y-intercept is forced to $y=0$:
+      - Y-intercept calculated normally:
+        - `=LINEST(y-values,x-values,TRUE,TRUE)`
+      - Y-intercept set to zero:
+        - `=LINEST(y-values,x-values,FALSE,TRUE)`
+      - Where:
+        - y-values are your $T^2$ values
+        - x-values are your $L$ values
+        - True to calculate y-intercept noramlly; False to set the y-intercept to zero
+        - True to return statistics on the fit
+    - See table below for what to expect in the 10 cells filled by the `LINEST` function:
       ```{table} Simplified Excel LINEST Output (showing only slope and intercept)
       :name: tab-excel-linest-simplified
       | Row | Column 1 (Slope)                         | Column 2 (Intercept)                         |
@@ -360,17 +421,33 @@ g_{\text{small-amp,max}} = 4\pi^2 \frac{(L + \delta L)}{(T - \delta T)^2}
       |  4  | *(Ignored)* Additional regression stats   | *(Ignored)*                                   |
       |  5  | *(Ignored)* Residual statistics           | *(Ignored)*                                   |
       ```
-    - [ ] Confirm your slope shown on your plot matches that calculated by the `LINEST` function
-    - [ ] From the expression for the period, the measured slope, $m$, should give you your best estimate of the value of $g$. Since the expression for $T^2$ is given by {eq}`M03_pendulum_Eq07`, the slope of your graph, $m = 4\pi^2/g$. Thus your final value for $g_\text{slope}$ is $4\pi^2/m$.
-    - [ ] Determine $\delta g_\text{slope}$, the uncertainty of your slope-derived value of $g$. Propagate the uncertainty of the fit's slope to maximize $g_\text{slope,maximized} = 4\pi^2/(m - \delta m)$, and take the difference (i.e. $\delta g_\text{slope} = g_\text{slope,maximized} - g_\text{slope}$).
+    - [ ] Confirm your slopes shown on your plot matches those calculated by the `LINEST` function
+    - [ ] From the expression for the period, the measured slope, $m$, should give you your best estimate of the value of $g$. Since the expression for $T^2$ is given by {eq}`M03_pendulum_Eq07`, the slope of your graph, $m = 4\pi^2/g$. Thus your final values for $g_\text{slope}$ (normal) and $g_{\text{slope,y-int=0}}$ are $4\pi^2/m$ based on their respective slope values.
+      - [ ] Do this for both y-intercept calculated normally, and when y-intercept is set to 0.
+    - [ ] Determine your final slope-derived $g$ values' uncertainties $\delta g_\text{slope}$ and $\delta g_\text{slope,y-int=0}$. To determine each, propagate the uncertainty of the fit's slope to maximize your $g$ value like $g_\text{slope,maximized} = 4\pi^2/(m - \delta m)$, and take the difference from your slope-derived value (i.e. $\delta g_\text{slope} = g_\text{slope,maximized} - g_\text{slope}$).
+      - [ ] Do this for both y-intercept calculated normally, and when y-intercept is set to 0.
     - [ ] Calculate the magnitude of the difference between your slope-derived value and the accepted value of $g$ (i.e. the difference $g_\text{slope} - g$).
+      - [ ] Do this for both y-intercept calculated normally, and when y-intercept is set to 0.
 
 
     ```{admonition} Discussion Point: Experimental Averages vs. Accepted
     :class: question
     - Compare your experimental values' uncertainties $\delta g$ to the difference between the average value for the case and the accepted value of $g$.
     - Do your experimental values for $g$ agree with the accepted value of $g$. In other words, does $g \pm \delta g$ overlap with the accepted value by covering the difference between the experimental and actual values?
-    - Think about this for your $g_{\text{small-amp,avg}}$, $g_{\text{corrected,avg}}$, $g_{\text{slope}}$.
+    - Think about this for your $g_{\text{small-amp,avg}}$, $g_{\text{corrected,avg}}$, $g_{\text{slope}}$, $g_{\text{slope,y-int=0}}$.
+    ```
+
+
+
+### ● Summary & Cleanup
+
+17. Create a summary table of your data (e.g. relevant final result values with uncertainty ranges and differences to expected values for each case).
+
+18. - [ ] ***BEFORE LEAVING LAB:***
+    ```{admonition} ✨🧹 PLEASE CLEAN UP & RETURN LAB TO ORIGINAL STATE 🧹✨
+    :class: warning
+    - Ensure pendulum is attached
+    - Return stop watches to front table
     ```
 
 
@@ -399,7 +476,7 @@ Defend why your data agrees with or disagrees with the actual value of $g$ and p
 
   - Make sure to submit your finalized data table (Excel sheet).
     - Please include relevant plot(s) including:
-      - $T^2$ vs. $L$ with all data points across the four small-angle cases (i.e. Cases 1 -- 4)
+      - **Single** plot of $T^2$ vs. $L$ with all data points across the four small-angle cases (i.e. Cases 1 -- 4) that shows both linear-fit trendlines and their equations, one with the y-intercept calculated normally, one with the y-intercept set to zero.
 
 
 ### ● Post-lab Writeup
@@ -409,7 +486,7 @@ Defend why your data agrees with or disagrees with the actual value of $g$ and p
   - What are your systematic and random errors?
   - What are sources of uncertainty?
   - How do your final results change based on your uncertainties (e.g. maximizing/minimizing values)?
-    - Of your quantities' uncertainties, which quantity affects your final result for $g$ the most?
+    - Based on your measured quantities' uncertainties, which quantity affects your final result for $g$ the most (e.g. quantity that increases your final results' range the most when considering the propagated uncertainty)?
 <!--- ~!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! make g slope unceratinty from excel--->
 - In a **paragraph**, summarize the results you have determined in each case. Consider:
   - What was the point of today’s lab; what did we aim to discover?
@@ -417,9 +494,11 @@ Defend why your data agrees with or disagrees with the actual value of $g$ and p
     - $g_{\text{small-amp,avg}}\pm\delta g_{\text{small-amp,avg}}$
     - $g_{\text{corrected,avg}}\pm\delta g_{\text{small-amp,avg}}$ (reminder, reusing the uncertainty here)
     - $g_{slope}\pm\delta g_{slope}$
+    - $g_{slope,y-int=0}\pm\delta g_{slope,y-int=0}$
   - Do each of the small-angle cases agree with each other (Cases 1 -- 4)? Why or why not using physical arguements?
   - How do the **uncorrected** and **corrected** accelerations due to gravity values for the large angle case (Case 5) compare to the other cases, including Case 4 of the same pendulum length?
   - What is the relationship between period and length for a simple pendulum (i.e. longer/shorter)?
+  - Why, physically, would it make sense for your trendlines to have a y-intercept of zero?
 
 
 
