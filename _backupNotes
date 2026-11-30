@@ -207,3 +207,70 @@ site:
 
 
 
+Simple Pendulum Table of cases:
+
+At near step 1:
+
+<!---
+    ```{table} Five experimental pendulum-length cases
+    :name: tab-five-pendulum-length-cases
+    | Case | Rough Pendulum Length | Angle Size |
+    |:----:|:----------------:|:----------:|
+    |  1   |     50 cm        |   small    |
+    |  2   |    100 cm        |   small    |
+    |  3   |    130 cm        |   small    |
+    |  4   |    170 cm        |   small    |
+    |  5   |    170 cm        |   LARGE    |
+    ```
+
+```{figure} PendulumFigures/M9_Pendulum_34_v01-2026.png
+:name: M03_pendulum_Fig34
+:width: auto
+:align: center
+
+Force Diagram and variables used in the pendulum experiment.
+```
+
+--->
+
+
+Step 3
+<!---
+3. Create a data table for the given case (this table can be copied/pasted for the additional cases):
+    - [ ] *Common data for the entire experiment* including the ball radius and the accepted $g = 9.803\,\text{m/s}^2$ for Fairfield.
+    - [ ] *Common data for each individual case* including:
+      - The case number
+      - The case description
+      - $y$: Measured thread length
+      - $L$: Calculated pendulum length
+      - $\delta L$: Estimated uncertainty in length
+      - $\theta_\text{displacement}$: Approximate angle of displacement
+    - *Data table* including, but not limited to:
+      - [ ] Enough **rows** to include all time trials for your group
+      - [ ] For each case, include **columns** for
+        - Trial number
+        - Lab member's initials
+        - $t_{10\text{cycles}}$: Measured **total time** of the 10 cycles (swing out and back to initial position)
+        - $\delta t_{10\text{cycles}}$: Estimated uncertainty in total time
+        - $T$: Period of a single swing as determined from your measured time
+        - $\delta T$: Uncertainty of the period similarly determined from $\delta t_{10\text{cycles}}$
+        - $g_\text{small-amp}$: Experimental value of small-amplitude-approximated acceleration due to gravity
+        - $\delta g_\text{small-amp}$: Uncertainty of small-amplitude-approximated experimental value from error propagation
+        - $Difference\,(g_{\text{small-amp}} - g)$: Magntitude of difference between $g_{\text{small-amp}}$ and the accepted $g$, i.e. how far away your small-amplitude-approximated value is from the accepted value of $g$
+        - $C_\text{Taylor}$: **Taylor Series correction factor**
+        - $g_\text{corrected}$: *Corrected* value of $g_\text{small-amp}$ by incorporating the additional terms of the **Taylor Series correction factor** that increases the period
+        - $Difference\,(g_{\text{corrected}} - g)$: Magntitude of difference between $g_{\text{corrected}}$ and the accepted $g$, i.e. how far away your corrected value is from the accepted value of $g$
+      - [ ] Include an additional row for summarizing your results including, but not limited to:
+        - $T_\text{avg}$: Average $T$ from all trials of the current case
+        - $g_{\text{small-amp,avg}}$: Average small-amplitude-approximated $g$ from all trials of the current case
+        - $\delta g_{\text{small-amp,avg}}$: Average uncertainty of $g$ from all trials of the current cases
+        - $Average\,Difference\,(g_{\text{small-amp,avg}} - g)$: Average magntitude of difference between $g_{\text{small-amp}}$ and the accepted $g$
+        - $g_\text{corrected,avg}$: Average corrected values of $g$
+        - $Average\,Difference\,(g_{\text{corrected,avg}} - g)$: Average magntitude of difference between $g_{\text{corrected}}$ and the accepted $g$
+        - $g_\text{slope}$: Slope-derived value of $g$ from fitting a trend line to all small-amplitude data points
+        - $\delta g_\text{slope}$: Uncertainty of slope-derived value of $g$, found by propagating the uncertainty of the slope of the fit
+        - $Difference\,(g_{\text{slope}} - g)$: Magntitude of difference between $g_{\text{slope}}$ and the accepted $g$
+      - [ ] Include an additional section for plotting and analysis
+        - Columns for all $L$ and $T^2$ values from all small-amplitude trials across all relevant cases combined together for easy plotting
+        - Section for `LINEST` function. Must be an empty 2 column $\times$ 5 row section in your spreadsheet as those cells will be autopopulated by the `LINEST` function later on. Used for determining the slope and the slope's uncertainty
+--->
