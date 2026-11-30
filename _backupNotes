@@ -207,6 +207,39 @@ site:
 
 
 
+
+Simple Pendulum lab:
+
+
+The implication of this small-angle assumption is that the pendulum never swings very far from the vertical. Therefore the restoring force, i.e. the force that is acting to return the pendulum to its equilibrium vertical position, is assumed to be acting *horizontally*.  This is clearly never true except at the equilibrium position where the restoring force is zero.  The implication of this assumption is that the actual restoring force is always *less* than the value we assume it to be.
+
+<!--- check on this ^^^ --->
+
+<!---
+```{math}
+:label: M03_pendulum_Eq09
+T = 2\pi \sqrt{\frac{L}{g}} \times C_\text{Taylor}
+```
+--->
+
+<!---
+```{math}
+:label: M03_pendulum_Eq04
+T = 2\pi \sqrt{\frac{L}{g}}  \left[ 1 +
+  \frac{1}{ 4} \sin^2\left(\frac{\theta}{2}\right) +
+  \frac{9}{64} \sin^4\left(\frac{\theta}{2}\right) + \ldots \right]
+```
+--->
+
+<!---
+```{math}
+:label: M03_pendulum_Eq08
+C_\text{Taylor} = \left[ 1 +
+  \frac{1}{ 4} \sin^2\left(\frac{\theta}{2}\right) +
+  \frac{9}{64} \sin^4\left(\frac{\theta}{2}\right) \right]
+```
+--->
+
 Simple Pendulum Table of cases:
 
 At near step 1:
@@ -291,3 +324,21 @@ near step 13
     \frac{1}{ 4} \sin^2\left(\frac{\theta}{2}\right) +
     \frac{9}{64} \sin^4\left(\frac{\theta}{2}\right) \right]^2
     ```
+
+
+old post lab
+
+<!---
+- Make sure to submit your finalized data table (Excel sheet)
+- What are your experimental values of g, and how do they compare to the accepted value? Do this for:
+  - Case averages of $g_{\text{avg}}$, (i.e. does $g_{\text{avg}} \pm \delta g_{\text{avg}}$ overlap with the accepted value by covering the difference between the experimental and actual values?)
+  - Case averaged of $g_\text{corrected,avg}$ (assuming similar uncertainty)
+  - Slope-derived $g_\text{slope}$ (assuming similar uncertainty)
+- Case 5 (large angle):
+  - How is Case 5 (large angle) different from the previous four?
+  - How does $g_\text{avg}$ of Case 5 compare to $g_{\text{avg}}$ of Case 4 (at the same $L$)?
+  - How does $g_\text{corrected,avg}$ of Case 5 compare to $g_{\text{avg}}$ of Case 4 (at the same $L$)? Do they agree more or less after the consideration of additional terms.
+- How do the periods relate to different lengths of pendulum?
+--->
+
+<!--- ~!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! make g slope unceratinty from excel--->
