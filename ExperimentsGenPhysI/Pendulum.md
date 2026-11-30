@@ -123,14 +123,7 @@ Had we not constrained the motion of the pendulum to small amplitudes, the expre
 :width: 100%
 :align: center
 ```
-<!---
-```{math}
-:label: M03_pendulum_Eq04
-T = 2\pi \sqrt{\frac{L}{g}}  \left[ 1 +
-  \frac{1}{ 4} \sin^2\left(\frac{\theta}{2}\right) +
-  \frac{9}{64} \sin^4\left(\frac{\theta}{2}\right) + \ldots \right]
-```
---->
+
 
 
 
@@ -146,14 +139,6 @@ For our uses today, we will only focus on the first three terms of the Taylor Se
 :width: 100%
 :align: center
 ```
-<!---
-```{math}
-:label: M03_pendulum_Eq08
-C_\text{Taylor} = \left[ 1 +
-  \frac{1}{ 4} \sin^2\left(\frac{\theta}{2}\right) +
-  \frac{9}{64} \sin^4\left(\frac{\theta}{2}\right) \right]
-```
---->
 
 
 simplifies our equation for the period to
@@ -164,12 +149,7 @@ simplifies our equation for the period to
 :width: 100%
 :align: center
 ```
-<!---
-```{math}
-:label: M03_pendulum_Eq09
-T = 2\pi \sqrt{\frac{L}{g}} \times C_\text{Taylor}
-```
---->
+
 
 When the pendulum swings with very small angles, the period is essentially independent of the amplitude.  However, from the more precise expression above for the period, this is not strictly true.  An amplitude decrease could result from the effects of friction in the pivot or air drag of the thread and mass.  Pendulum clock makers go to great pains to not only keep the length constant, but the amplitude of the swing as well.  Since we will average over many cycles, we must also assume that the amplitude does not change as we measure the period.  In our experiment, we might be tempted to average a very large number of cycles to reduce measurement errors.  However the necessarily larger initial amplitude together with the decreasing amplitude caused by friction effects would change the average period.  For the last case, we will do just that by deliberately starting with a large amplitude and observe whether there is an increase in the measured period.
 
@@ -432,18 +412,7 @@ For each case (see {numref}`tab-five-pendulum-length-cases`), perform 5 trials p
 
 (postlabs_simple_pendulum)=
 ## Post-Lab Submission --- Interpretation of Results
-<!---
-- Make sure to submit your finalized data table (Excel sheet)
-- What are your experimental values of g, and how do they compare to the accepted value? Do this for:
-  - Case averages of $g_{\text{avg}}$, (i.e. does $g_{\text{avg}} \pm \delta g_{\text{avg}}$ overlap with the accepted value by covering the difference between the experimental and actual values?)
-  - Case averaged of $g_\text{corrected,avg}$ (assuming similar uncertainty)
-  - Slope-derived $g_\text{slope}$ (assuming similar uncertainty)
-- Case 5 (large angle):
-  - How is Case 5 (large angle) different from the previous four?
-  - How does $g_\text{avg}$ of Case 5 compare to $g_{\text{avg}}$ of Case 4 (at the same $L$)?
-  - How does $g_\text{corrected,avg}$ of Case 5 compare to $g_{\text{avg}}$ of Case 4 (at the same $L$)? Do they agree more or less after the consideration of additional terms.
-- How do the periods relate to different lengths of pendulum?
---->
+
 
 ```{admonition} Defend your conclusions with your data
 :class: important
@@ -465,7 +434,6 @@ Defend why your data agrees with or disagrees with the actual value of $g$ and p
   - What are sources of uncertainty?
   - How do your final results change based on your uncertainties (e.g. maximizing/minimizing values)?
     - Based on your measured quantities' uncertainties, which quantity affects your final result for $g$ the most (e.g. quantity that increases your final results' range the most when considering the propagated uncertainty)?
-<!--- ~!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! make g slope unceratinty from excel--->
 - In a **paragraph**, summarize the results you have determined in each case. Consider:
   - What was the point of today’s lab; what did we aim to discover?
   - Compare your averaged values to the accepted value of $g$ for Fairfield, CT, for each length case including:
