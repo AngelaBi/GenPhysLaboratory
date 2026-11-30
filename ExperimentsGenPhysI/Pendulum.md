@@ -280,7 +280,7 @@ Force Diagram and variables used in the pendulum experiment.
       :align: center
       ```
     - [ ] Include an additional data row for summarizing your results including, but not limited to:
-      ```{figure} PendulumFigures/M9_Pendulum_33_v02-2026.png
+      ```{figure} PendulumFigures/M9_Pendulum_33_v03-2026.png
       :name: M03_pendulum_Fig33
       :width: 100%
       :class: full-height
@@ -391,8 +391,14 @@ g_{\text{small-amp,max}} = 4\pi^2 \frac{(L + \delta L)}{(T - \delta T)^2}
 
 16. **Graphical Analysis:**
 
+    - [ ] Create an additional section for plotting and related analysis. Make additional columns as needed and prepare sections:
+      ```{figure} PendulumFigures/M9_Pendulum_34_v01-2026.png
+      :name: M03_pendulum_Fig34
+      :width: 100%
+      :class: full-height
+      :align: center
+      ```
     - [ ] Using ***all data points*** (not just the averages) from the four *small amplitude* cases (Cases 1--4), plot the square of the period, $T^2$, as a function of the pendulum length $L$ (i.e. dependent variable $T^2$ on y-axis, independent variable $L$ on x-axis). **Do not** use the large angle Case 5.
-      - As needed, make additional columns that include all necessary data points in a single, uninterrupted list of data points
       - Draw two best-fit lines through your data points. You can do so by right clicking on data points on the plot and selecting "Add Trendline"; alternatively, you can double click on the chart, left click on the data points, and use the format sidebar to add and edit trendlines.
         - [ ] For Trendline 1:
           - Set trend type to Linear. ***Consider: why?***
@@ -441,7 +447,7 @@ g_{\text{small-amp,max}} = 4\pi^2 \frac{(L + \delta L)}{(T - \delta T)^2}
 
 ### ● Summary & Cleanup
 
-17. Create a summary table of your data (e.g. relevant final result values with uncertainty ranges and differences to expected values for each case).
+17. Create a summary table of your data (e.g. relevant final results with uncertainty ranges and differences to expected values for each case for $g_{\text{small-amp,avg}}$, $g_{\text{corrected,avg}}$, $g_{\text{slope}}$, $g_{\text{slope,y-int=0}}$).
 
 18. - [ ] ***BEFORE LEAVING LAB:***
     ```{admonition} ✨🧹 PLEASE CLEAN UP & RETURN LAB TO ORIGINAL STATE 🧹✨
