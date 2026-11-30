@@ -211,6 +211,10 @@ site:
 Simple Pendulum lab:
 
 
+The implication of this small-angle assumption is that the pendulum never swings very far from the vertical. Therefore the restoring force, i.e. the force that is acting to return the pendulum to its equilibrium vertical position, is assumed to be acting *horizontally*.  This is clearly never true except at the equilibrium position where the restoring force is zero.  The implication of this assumption is that the actual restoring force is always *less* than the value we assume it to be.
+
+<!--- check on this ^^^ --->
+
 <!---
 ```{math}
 :label: M03_pendulum_Eq09

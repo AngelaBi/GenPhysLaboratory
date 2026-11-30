@@ -46,7 +46,6 @@ For small angles, the value of the $\sin(\theta) = x/L$.
 
 The implication of this small-angle assumption is that the pendulum never swings very far from the vertical. Therefore the restoring force, i.e. the force that is acting to return the pendulum to its equilibrium vertical position, is assumed to be acting *horizontally*.  This is clearly never true except at the equilibrium position where the restoring force is zero.  The implication of this assumption is that the actual restoring force is always *less* than the value we assume it to be.
 
-<!--- check on this ^^^ --->
 
 The period of the pendulum is the time it takes to swing through a complete cycle, or one complete swing out and back to the starting point. Using the small angle assumption described above, we can write the restoring force as
 
