@@ -274,3 +274,20 @@ Step 3
         - Columns for all $L$ and $T^2$ values from all small-amplitude trials across all relevant cases combined together for easy plotting
         - Section for `LINEST` function. Must be an empty 2 column $\times$ 5 row section in your spreadsheet as those cells will be autopopulated by the `LINEST` function later on. Used for determining the slope and the slope's uncertainty
 --->
+
+near step 11
+<!---
+```{math}
+:label: M03_pendulum_Eq05
+g_{\text{small-amp,max}} = 4\pi^2 \frac{(L + \delta L)}{(T - \delta T)^2}
+```
+--->
+
+near step 13
+
+    ```{math}
+    :label: M03_pendulum_Eq06
+    g = 4\pi^2 \frac{L}{T^2} \left[ 1 +
+    \frac{1}{ 4} \sin^2\left(\frac{\theta}{2}\right) +
+    \frac{9}{64} \sin^4\left(\frac{\theta}{2}\right) \right]^2
+    ```
