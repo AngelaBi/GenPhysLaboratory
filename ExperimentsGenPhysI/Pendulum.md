@@ -117,30 +117,59 @@ T^2 = \frac{4\pi^2}{g} L
 
 Had we not constrained the motion of the pendulum to small amplitudes, the expression for the period would be given by the small-amplitude approximation multiplied by an infinite Taylor Series of additional, smaller correction terms
 
+
+```{figure} PendulumFigures/M9_Pendulum_10_M03_pendulum_Eq04_v01-2026.png
+:name: M03_pendulum_Eq04
+:width: 100%
+:align: center
+```
+<!---
 ```{math}
 :label: M03_pendulum_Eq04
 T = 2\pi \sqrt{\frac{L}{g}}  \left[ 1 +
   \frac{1}{ 4} \sin^2\left(\frac{\theta}{2}\right) +
   \frac{9}{64} \sin^4\left(\frac{\theta}{2}\right) + \ldots \right]
 ```
+--->
+
+
+
+
 
 Thus as the angle gets larger, the period increases as those additional terms become significant. You can see example of this by the slightly longer period of the large angle example in {ref}`SimplePendulumDemoVideo-01`. 
 
 For our uses today, we will only focus on the first three terms of the Taylor Series, and call everything in the brackets our ***Taylor Series correction factor***, denoted as $C_\text{Taylor}$, such that
 
+
+```{figure} PendulumFigures/M9_Pendulum_11_M03_pendulum_Eq08_v01-2026.png
+:name: M03_pendulum_Eq08
+:width: 100%
+:align: center
+```
+<!---
 ```{math}
 :label: M03_pendulum_Eq08
 C_\text{Taylor} = \left[ 1 +
   \frac{1}{ 4} \sin^2\left(\frac{\theta}{2}\right) +
   \frac{9}{64} \sin^4\left(\frac{\theta}{2}\right) \right]
 ```
+--->
+
 
 simplifies our equation for the period to
 
+
+```{figure} PendulumFigures/M9_Pendulum_12_M03_pendulum_Eq09_v01-2026.png
+:name: M03_pendulum_Eq09
+:width: 100%
+:align: center
+```
+<!---
 ```{math}
 :label: M03_pendulum_Eq09
 T = 2\pi \sqrt{\frac{L}{g}} \times C_\text{Taylor}
 ```
+--->
 
 When the pendulum swings with very small angles, the period is essentially independent of the amplitude.  However, from the more precise expression above for the period, this is not strictly true.  An amplitude decrease could result from the effects of friction in the pivot or air drag of the thread and mass.  Pendulum clock makers go to great pains to not only keep the length constant, but the amplitude of the swing as well.  Since we will average over many cycles, we must also assume that the amplitude does not change as we measure the period.  In our experiment, we might be tempted to average a very large number of cycles to reduce measurement errors.  However the necessarily larger initial amplitude together with the decreasing amplitude caused by friction effects would change the average period.  For the last case, we will do just that by deliberately starting with a large amplitude and observe whether there is an increase in the measured period.
 
@@ -228,6 +257,7 @@ When the pendulum swings with very small angles, the period is essentially indep
       :class: full-height
       :align: center
       ```
+    - {ref}`Reminder:<spreadsheet-data-analysis-setup>` Spreadsheets should be built by you, not LLMs or other AI chat bots. Should be easily followable from your own headings, equations, etc. in a single sheet.
 
 
 
@@ -286,11 +316,13 @@ For each case (see {numref}`tab-five-pendulum-length-cases`), perform 5 trials p
 11. - [ ] Similarly, determine $\delta g_\text{small-amp}$, the uncertainty of your value for $g$. Make $g$ as large as your uncertainties allow and subtract the original value; the difference is the uncertainty in $g$. In other words, 
     - [ ] Maximize $g_{\text{small-amp,max}}$ with a smaller period and larger pendulum length: using ($T - \delta T$) as the period and ($L + \delta L$) to make $g_{\text{small-amp,max}}$ bigger by dividing by a smaller period and multiplying by a longer length. 
     - [ ] Then get the uncertainty by $\delta g_\text{small-amp} = g_{\text{small-amp,max}} - g_\text{small-amp}$.
+    ```{figure} PendulumFigures/M9_Pendulum_13_M03_pendulum_Eq05_v01-2026.png
+    :name: M03_pendulum_Eq05
+    :width: 100%
+    :align: center
+    ```
 
-```{math}
-:label: M03_pendulum_Eq05
-g_{\text{small-amp,max}} = 4\pi^2 \frac{(L + \delta L)}{(T - \delta T)^2}
-```
+
 
 12. - [ ] Calculate the magnitude of the difference between your experimental value and the accepted value of $g$ (i.e. the difference $g_{\text{small-amp}} - g$).
 
@@ -301,15 +333,13 @@ g_{\text{small-amp,max}} = 4\pi^2 \frac{(L + \delta L)}{(T - \delta T)^2}
 
 13. Calculate the corrected value, $g_\text{corrected}$ by:
 
-    - [ ] Calculating the **Taylor Series correction factor** $C_\text{Taylor}$ using {eq}`M03_pendulum_Eq08` (i.e. the first three terms of the brackets of {eq}`M03_pendulum_Eq04`).
-    - [ ] Then multiplying your small-amplitude experimental value by the square of your **Taylor Series correction factor**. This is like solving {eq}`M03_pendulum_Eq09` for $g$, leading to {eq}`M03_pendulum_Eq03` becoming {eq}`M03_pendulum_Eq06`. 
+    - [ ] Calculating the **Taylor Series correction factor** $C_\text{Taylor}$ using {ref}`(11)<M03_pendulum_Eq08>` (i.e. the first three terms of the brackets of {ref}`(10)<M03_pendulum_Eq04>`).
+    - [ ] Then multiplying your small-amplitude experimental value by the square of your **Taylor Series correction factor**. This is like solving {ref}`(12)<M03_pendulum_Eq09>` for $g$, leading to {eq}`M03_pendulum_Eq03` becoming {ref}`(14)<M03_pendulum_Eq06>`. 
     - [ ] ***Note:*** Today, we will just assume the uncertainty of the corrected value is the same as $\delta g_{\text{small-amp}}$.
-
-    ```{math}
-    :label: M03_pendulum_Eq06
-    g = 4\pi^2 \frac{L}{T^2} \left[ 1 +
-    \frac{1}{ 4} \sin^2\left(\frac{\theta}{2}\right) +
-    \frac{9}{64} \sin^4\left(\frac{\theta}{2}\right) \right]^2
+    ```{figure} PendulumFigures/M9_Pendulum_14_M03_pendulum_Eq06_v01-2026.png
+    :name: M03_pendulum_Eq06
+    :width: 100%
+    :align: center
     ```
 
     ```{admonition} Excel Syntax
